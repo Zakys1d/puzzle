@@ -1,0 +1,61 @@
+* {
+
+
+.header,
+.footer,
+.puzzle-section {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.header h1 {
+  color: #2c5d8a;
+  margin-bottom: 10px;
+}
+
+
+.puzzle-container {
+  width: 600px;
+  margin: auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+  border: 6px solid #2c5d8a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.piece {
+  width: 150px;
+  height: 133px;
+}
+
+.a { order: 1; }
+.k { order: 2; }
+.c { order: 3; }
+.d { order: 4; }
+
+.e { order: 5; }
+.f { order: 6; }
+.g { order: 7; }
+.h { order: 8; }
+
+.i { order: 9; }
+.l { order: 10; }
+.b { order: 11; }
+.m { order: 12; }
+
+.j {
+  display: none;
+}
+
+.footer {
+  font-weight: bold;
+  color: #2c5d8a;
+}}
